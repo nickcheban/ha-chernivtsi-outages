@@ -1,0 +1,13 @@
+{
+  "domain": "chernivtsi_outages",
+  "name": "Chernivtsi Outages",
+  "codeowners": ["@nickcheban"],
+  "config_flow": true,
+  "documentation": "https://github.com/nickcheban/ha-chernivtsi-outages",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/nickcheban/ha-chernivtsi-outages/issues",
+  "loggers": ["custom_components.chernivtsi_outages"],
+  "requirements": [],
+  "version": "0.1.0"
+}
