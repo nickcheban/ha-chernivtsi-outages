@@ -1,4 +1,4 @@
-"""All translation files must have the same keys as strings.json."""
+"""All translation files must have the same keys as en.json."""
 
 import json
 from pathlib import Path
@@ -17,9 +17,9 @@ def _keys(obj, prefix=""):
     return {prefix}
 
 
-@pytest.mark.parametrize("lang", ["en", "uk", "ru"])
+@pytest.mark.parametrize("lang", ["uk", "ru"])
 def test_translation_keys_match(lang: str) -> None:
-    strings = json.loads((BASE / "strings.json").read_text(encoding="utf-8"))
+    strings = json.loads((BASE / "translations" / "en.json").read_text(encoding="utf-8"))
     tr = json.loads((BASE / "translations" / f"{lang}.json").read_text(encoding="utf-8"))
     assert _keys(tr) == _keys(strings)
 
@@ -31,3 +31,5 @@ def test_manifest_and_hacs() -> None:
     for key in ("domain", "name", "codeowners", "documentation", "iot_class", "version"):
         assert manifest[key]
     assert hacs["name"] == manifest["name"]
+    assert manifest["categories"] == ["local_services"]
+    assert not (BASE / "strings.json").exists()  # custom integrations ship translations/ only

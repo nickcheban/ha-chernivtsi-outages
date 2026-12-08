@@ -24,6 +24,9 @@
 
 ## Встановлення
 
+[![Відкрити ваш Home Assistant і додати репозиторій у HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=nickcheban&repository=ha-chernivtsi-outages&category=integration)
+[![Відкрити ваш Home Assistant і почати налаштування інтеграції.](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=chernivtsi_outages)
+
 ### HACS (рекомендовано)
 
 1. HACS → ⋮ → **Custom repositories** → URL `https://github.com/nickcheban/ha-chernivtsi-outages`,
